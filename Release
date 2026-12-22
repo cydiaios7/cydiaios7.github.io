@@ -1,0 +1,8 @@
+Origin: fixcydia
+Label: fixcydia
+Suite: stable
+Version: 1.0
+Codename: ios7
+Architectures: iphoneos-arm
+Components: main
+Description: iOS 7 jailbreak tools, SSH and fixes for legacy jailbroken iOS
