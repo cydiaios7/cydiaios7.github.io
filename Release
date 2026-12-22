@@ -1,8 +1,16 @@
-Origin: darksky
-Label: darksky
+Origin: cydiaios7
+Label: cydiaios7
 Suite: stable
 Version: 1.0
 Codename: ios7
-Architectures: iphoneos-arm
+Architectures: iphoneos-arm iphoneos-arm64
 Components: main
-Description: iOS 7 jailbreak tools, SSH and fixes for legacy jailbroken iOS
+Description: iOS jailbreak tools, SSH and fixes
+MD5Sum:
+ 0fd7cfb206b794eb4dada1c3c2a72378 1062 Packages
+ 456f61cfa8d3c147f055a167da63825a 596 Packages.gz
+ 5f24b0df43fa4b0f064eed16d8783454 655 Packages.bz2
+SHA256:
+ 31ebd2925a79b8f81c07616c402ebe8a5ee6f4d63cc2096f5a446285f45e45c2 1062 Packages
+ ec8f1f85c069d2cb31b54bb5410444b4232efd7cd8c01ee089018c70b000c5b9 596 Packages.gz
+ 7072660c2a1fa7cfd7c9840585abd695d39e37ef556543f5c7f7fad4f6111f20 655 Packages.bz2
