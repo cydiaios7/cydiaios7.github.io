@@ -1,8 +1,32 @@
-<!doctype html><html><head><meta charset="utf-8"><title>fixcydia</title>
-<style>body{font-family:-apple-system,Helvetica,Arial;max-width:640px;margin:3em auto;padding:0 1em;line-height:1.5}code{background:#f2f2f2;padding:2px 6px;border-radius:4px}</style></head>
-<body><h1>fixcydia</h1>
-<p>A Cydia/APT repo supplying <b>iOS 7 jailbreak tools</b>, SSH, and fixes for legacy jailbroken iPhones &amp; iPads.</p>
-<h3>Add in Cydia</h3>
-<p>Public: <code>https://iloveiphones.github.io/darksky/</code></p>
-<p>Local (direct to the hardware on your Wi-Fi): <code>http://Masons-MacBook-Air.local:8080/</code></p>
-</body></html>
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lightsky</title>
+<style>
+ body{font-family:-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;max-width:640px;margin:48px auto;padding:0 22px;color:#15151a;line-height:1.55}
+ h1{font-size:2.3rem;margin:0 0 .15em;letter-spacing:-.02em}
+ h2{font-size:1.1rem;margin:1.8em 0 .5em;color:#15151a}
+ .sub{color:#6a6a73;margin-top:0}
+ code{background:#f3f3f5;padding:.16em .45em;border-radius:6px;font-size:.95em;word-break:break-all}
+ .card{background:#f7f7f9;border:1px solid #ececf0;border-radius:12px;padding:15px 17px;margin:14px 0}
+ a{color:#0a84ff;text-decoration:none}
+ a:hover{text-decoration:underline}
+ .note{color:#6a6a73;font-size:.88rem;margin-top:.5em}
+</style>
+</head>
+<body>
+<h1>lightsky</h1>
+<p class="sub">A Cydia/APT repo — iOS 7 jailbreak tools, SSH, and fixes for legacy jailbroken iPhones &amp; iPads.</p>
+
+<h2>Add in Cydia</h2>
+<p><code>https://cydiaios7.github.io/</code></p>
+
+<div class="card">
+<strong>On iOS 7 / 8, do this first</strong><br>
+Install the <a href="ISRGRootX1.mobileconfig">ISRG Root X1 certificate</a>, then add the repo above.
+<div class="note">Old iOS doesn't ship Let's Encrypt's root, so without it this repo (and other modern-HTTPS sites) won't load. Open the link on the device, accept the warning, then Settings &rarr; Install.</div>
+</div>
+</body>
+</html>
